@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="Assets/logo.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Apex Traders</title>
+</head>
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+
+<body>
+    <!-- Navbar -->
+    <header class="bg-white shadow-md fixed top-0 left-0 w-full z-50">
+        <nav class="max-w-[1200px] mx-auto flex items-center justify-between px-6 py-4">
+
+            <!-- Logo -->
+            <a href="#" class="flex items-center">
+                <img src="Assets/logo.jpeg" alt="Logo" class="h-12 w-12 object-cover">
+                <span class="ml-2 text-2xl font-bold">Apex </span>
+                <span class="ml-2 text-3xl font-bold text-green-600"> Pharmacy</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex items-center space-x-8 text-lg font-medium">
+                <li><a href="#" class="hover:text-green-600 transition">Home</a></li>
+                <li><a href="#products" class="hover:text-green-600 transition">Products</a></li>
+                <li><a href="#" class="hover:text-green-600 transition">New Items</a></li>
+                <li><a href="shortage.html" class="hover:text-green-600 transition">Shortage Items</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-3xl">
+                ☰
+            </button>
+        </nav>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu"
+            class="hidden flex-col bg-white shadow-md md:hidden px-6 py-4 space-y-4 text-lg font-medium">
+            <a href="#" class="block hover:text-green-600 transition">Home</a>
+            <a href="#" class="block hover:text-green-600 transition">Products</a>
+            <a href="#" class="block hover:text-green-600 transition">Newly Items</a>
+            <a href="#" class="block hover:text-green-600 transition">Shortage Items</a>
+        </div>
+    </header>
+
+    <!-- Script to toggle mobile menu -->
+
+
+
+    <!-- Hero Section -->
+    <section class="w-full h-[90vh] bg-cover bg-center bg-no-repeat relative flex items-center"
+        style="background-image: url('Assets/martina-jorden-JDAR_lH5dPU-unsplash.jpg');">
+        <!-- Dark overlay -->
+        <div class="absolute inset-0 bg-black/60"></div>
+
+        <!-- Content -->
+        <div class="relative max-w-[1200px] mx-auto px-6 text-white">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight drop-shadow-lg">
+                Your Trusted <span class="text-green-400">Pharmacy</span><br>
+                For Every Healthcare Need
+            </h1>
+
+            <p class="mt-4 max-w-xl text-lg sm:text-xl text-gray-200 leading-relaxed">
+                We provide high-quality medicines, health products & quick delivery at your doorstep.
+            </p>
+
+            <div class="mt-6">
+                <a href="#products"
+                    class="bg-green-500 hover:bg-green-600 px-8 py-3 rounded-lg text-lg font-semibold shadow-md transition">
+                    Shop Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Section – Pharmacy Features -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-[1200px] mx-auto px-6 text-center">
+
+            <!-- Heading -->
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-800">
+                What We Offer
+            </h2>
+            <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+                We provide reliable healthcare products and services for your everyday needs.
+            </p>
+
+            <!-- Cards -->
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Card 1 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+                    <div
+                        class="w-16 h-16 mx-auto bg-green-100 text-green-600 rounded-full flex items-center justify-center text-3xl">
+                        💊
+                    </div>
+                    <h3 class="mt-5 text-xl font-semibold text-gray-800">Quality Medicines</h3>
+                    <p class="text-gray-600 mt-3">
+                        We provide 100% authentic and government-approved medicines.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+                    <div
+                        class="w-16 h-16 mx-auto bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-3xl">
+                        🚚
+                    </div>
+                    <h3 class="mt-5 text-xl font-semibold text-gray-800">Fast Delivery</h3>
+                    <p class="text-gray-600 mt-3">
+                        Quick and reliable delivery right at your doorstep.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+                    <div
+                        class="w-16 h-16 mx-auto bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center text-3xl">
+                        🧪
+                    </div>
+                    <h3 class="mt-5 text-xl font-semibold text-gray-800">Health Products</h3>
+                    <p class="text-gray-600 mt-3">
+                        Vitamins, supplements, and wellness products in one place.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories Section -->
+    <section id="products" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                Our Product Categories
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Category Card -->
+                <div class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-xl transition">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" alt="Medicines"
+                        class="w-20 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Medicines</h3>
+                    <p class="text-gray-500 text-sm mt-2">All types of medical drugs.</p>
+                </div>
+
+                <div class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-xl transition">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2965/2965561.png" alt="Personal Care"
+                        class="w-20 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Personal Care</h3>
+                    <p class="text-gray-500 text-sm mt-2">Daily health & skincare items.</p>
+                </div>
+
+                <div class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-xl transition">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2965/2965570.png" alt="Vitamins"
+                        class="w-20 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Vitamins</h3>
+                    <p class="text-gray-500 text-sm mt-2">Supplements for better health.</p>
+                </div>
+
+                <div class="bg-white shadow-md rounded-xl p-6 text-center hover:shadow-xl transition">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2965/2965556.png" alt="Baby Care"
+                        class="w-20 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Baby Care</h3>
+                    <p class="text-gray-500 text-sm mt-2">Products for newborns & toddlers.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                Our Popular Products
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Product Card -->
+                <div class="bg-gray-50 rounded-xl shadow-lg p-6 hover:shadow-2xl transition text-center">
+                    <img src="Assets/vigurine.jpg" alt="Vigurine" class="w-24 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Vigurine</h3>
+                    <p class="text-gray-500 text-sm mt-1">Energy & health tonic.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl shadow-lg p-6 hover:shadow-2xl transition text-center">
+                    <img src="Assets/ghutti.jpg" alt="Ghutti" class="w-24 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Ghutti</h3>
+                    <p class="text-gray-500 text-sm mt-1">Traditional herbal ghutti.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl shadow-lg p-6 hover:shadow-2xl transition text-center">
+                    <img src="Assets/naunehal.jpg" alt="Naunehal" class="w-24 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Naunehal</h3>
+                    <p class="text-gray-500 text-sm mt-1">For digestion & baby health.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl shadow-lg p-6 hover:shadow-2xl transition text-center">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3087/3087477.png" alt="Laal Sharbat"
+                        class="w-24 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Laal Sharbat</h3>
+                    <p class="text-gray-500 text-sm mt-1">Refreshing herbal syrup.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl shadow-lg p-6 hover:shadow-2xl transition text-center">
+                    <img src="Assets/toot-siah_1.webp" alt="Toot Siah" class="w-24 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">Toot Siah</h3>
+                    <p class="text-gray-500 text-sm mt-1">Traditional black mulberry syrup.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl shadow-lg p-6 hover:shadow-2xl transition text-center">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png" alt="More Products"
+                        class="w-24 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700">More Herbal Items</h3>
+                    <p class="text-gray-500 text-sm mt-1">Explore our full product range.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                Why Choose Our Pharmacy
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+                <!-- Feature Card -->
+                <div
+                    class="bg-white rounded-xl shadow-lg p-8 text-center transform hover:scale-105 transition duration-500">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" alt="Fast Delivery"
+                        class="w-16 h-16 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700 mb-2">Fast Delivery</h3>
+                    <p class="text-gray-500 text-sm">Get your medicines delivered at your doorstep quickly and safely.
+                    </p>
+                </div>
+
+                <div
+                    class="bg-white rounded-xl shadow-lg p-8 text-center transform hover:scale-105 transition duration-500">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2972/2972133.png" alt="Quality Products"
+                        class="w-16 h-16 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700 mb-2">Quality Products</h3>
+                    <p class="text-gray-500 text-sm">All our products are 100% genuine and certified for your health and
+                        safety.</p>
+                </div>
+
+                <div
+                    class="bg-white rounded-xl shadow-lg p-8 text-center transform hover:scale-105 transition duration-500">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2989/2989988.png" alt="Customer Support"
+                        class="w-16 h-16 mx-auto mb-4">
+                    <h3 class="text-xl font-semibold text-gray-700 mb-2">24/7 Customer Support</h3>
+                    <p class="text-gray-500 text-sm">Our team is always available to help you with queries and guidance
+                        on medications.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                Contact Us
+            </h2>
+
+            <div class="flex flex-col lg:flex-row gap-12">
+
+                <!-- Contact Form -->
+                <div class="flex-1 bg-gray-50 p-8 rounded-2xl shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-6 text-gray-700">Send Us a Message</h3>
+                    <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col">
+                            <label class="text-gray-600 mb-1">First Name</label>
+                            <input type="text" placeholder="First Name"
+                                class="p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition">
+                        </div>
+
+                        <div class="flex flex-col">
+                            <label class="text-gray-600 mb-1">Last Name</label>
+                            <input type="text" placeholder="Last Name"
+                                class="p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition">
+                        </div>
+
+                        <div class="flex flex-col">
+                            <label class="text-gray-600 mb-1">Email</label>
+                            <input type="email" placeholder="Email"
+                                class="p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition">
+                        </div>
+
+                        <div class="flex flex-col">
+                            <label class="text-gray-600 mb-1">Phone</label>
+                            <input type="tel" placeholder="Phone Number"
+                                class="p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition">
+                        </div>
+
+                        <div class="md:col-span-2 flex flex-col">
+                            <label class="text-gray-600 mb-1">Message</label>
+                            <textarea rows="5" placeholder="Write your message"
+                                class="p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 transition"></textarea>
+                        </div>
+
+                        <div class="md:col-span-2 flex justify-center">
+                            <button type="submit"
+                                class="bg-yellow-400 hover:bg-yellow-300 text-black font-bold py-3 px-8 rounded-md shadow-md transition-all hover:shadow-lg">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="flex-1 bg-gray-800 text-white p-8 rounded-2xl shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-6">Get in Touch</h3>
+                        <p class="mb-6">Have questions or need help? Contact us through the following ways:</p>
+
+                        <div class="mb-4 p-4 bg-gray-700 rounded-xl shadow-inner">
+                            <p class="uppercase text-xs mb-1">Email</p>
+                            <p class="font-medium">info@MuhammadArslan.com</p>
+                        </div>
+
+                        <div class="mb-4 p-4 bg-gray-700 rounded-xl shadow-inner">
+                            <p class="uppercase text-xs mb-1">Phone</p>
+                            <p class="font-medium">+92 234 567 890</p>
+                        </div>
+
+                        <div class="mb-4 p-4 bg-gray-700 rounded-xl shadow-inner">
+                            <p class="uppercase text-xs mb-1">Address</p>
+                            <p class="font-medium">Chiniot Bazar , Faisalabad, Pakistan</p>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="mt-6 flex gap-4 justify-center lg:justify-start">
+                        <a href="#" class="hover:text-yellow-400 transition">
+                            <i class="fab fa-facebook-f"></i> Facebook
+                        </a>
+                        <a href="#" class="hover:text-yellow-400 transition">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                        <a href="#" class="hover:text-yellow-400 transition">
+                            <i class="fab fa-youtube"></i> YouTube
+                        </a>
+                        <a href="#" class="hover:text-yellow-400 transition">
+                            <i class="fab fa-linkedin-in"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section>
+        <footer class="bg-gray-900 text-white py-10">
+            <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+
+                <!-- Logo & About -->
+                <div>
+                    <h2 class="text-2xl font-bold mb-3">Apex Traders</h2>
+                    <p class="text-gray-300 text-sm">
+                        Your trusted pharmacy partner providing genuine medicines,
+                        healthcare products, and professional guidance.
+                    </p>
+                </div>
+
+                <!-- Useful Links -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="/" class="hover:text-yellow-400">Home</a></li>
+                        <li><a href="/about" class="hover:text-yellow-400">About Us</a></li>
+                        <li><a href="/products" class="hover:text-yellow-400">Products</a></li>
+                        <li><a href="/contact" class="hover:text-yellow-400">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">Contact</h3>
+                    <p class="text-gray-300 text-sm"><strong>Address:</strong> Chiniot Bazar Faisalabad Pakistan.</p>
+                    <p class="text-gray-300 text-sm"><strong>Phone:</strong> +92 301 2345678</p>
+                    <p class="text-gray-300 text-sm"><strong>Email:</strong> @arslanapextraders.com</p>
+                </div>
+
+                <!-- Social -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">Follow Us</h3>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-yellow-400">Facebook</a>
+                        <a href="#" class="hover:text-yellow-400">Instagram</a>
+                        <a href="#" class="hover:text-yellow-400">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="border-t border-gray-700 mt-8 pt-4 text-center text-gray-400 text-sm">
+                © 2025 Apex Traders. All Rights Reserved.
+            </div>
+        </footer>
+    </section>
+    <!-- Mobile Menu Script -->
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+
+</html>
